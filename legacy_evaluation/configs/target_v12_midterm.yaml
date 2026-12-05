@@ -1,0 +1,23 @@
+path: .
+train: target_pose/train/images
+val: target_eval_video_split_v1/val/images
+test: target_eval_video_split_v1/test/images
+nc: 1
+names:
+  0: insect
+keypoints:
+  - head
+  - antennaL
+  - antennaR
+  - forelegL4
+  - forelegR4
+  - wingL
+  - wingR
+  - hindlegL4
+  - hindlegR4
+  - abdomen
+  - midlegL4
+  - midlegR4
+  - thorax
+kpt_shape: [13, 3]
+flip_idx: [0, 2, 1, 4, 3, 6, 5, 8, 7, 9, 11, 10, 12]

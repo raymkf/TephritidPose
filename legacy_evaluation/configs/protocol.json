@@ -1,0 +1,81 @@
+{
+  "native_arguments": {
+    "source": "fly_ultra_source",
+    "target": "fly_ultra_target",
+    "target_ssl": "fly_ultra_target_mt",
+    "arch": "pose_resnet101",
+    "inp_res": 256,
+    "out_res": 64,
+    "image_size": 256,
+    "heatmap_size": 64,
+    "sigma": 1,
+    "label_type": "Gaussian",
+    "flip": false,
+    "seed": 0,
+    "k": 1,
+    "batch_size": 32,
+    "test_batch": 1,
+    "rotation_stu": 60,
+    "rotation_tea": 60,
+    "shear_stu": [
+      -30,
+      30
+    ],
+    "shear_tea": [
+      -30,
+      30
+    ],
+    "translate_stu": [
+      0.05,
+      0.05
+    ],
+    "translate_tea": [
+      0.05,
+      0.05
+    ],
+    "scale_stu": [
+      0.6,
+      1.3
+    ],
+    "scale_tea": [
+      0.6,
+      1.3
+    ],
+    "color_stu": 0.25,
+    "color_tea": 0.25,
+    "blur_stu": 0,
+    "blur_tea": 0,
+    "s2t_freq": 0.5,
+    "s2t_alpha": [
+      0,
+      1
+    ],
+    "t2s_freq": 0.5,
+    "t2s_alpha": [
+      0,
+      1
+    ],
+    "teacher_alpha": 0.999,
+    "mask_ratio": 0.5,
+    "occlude_rate": 0.5,
+    "occlude_thresh": 0.9,
+    "occlude_size": 10,
+    "lambda_a": 1.0,
+    "lambda_b": 0.1,
+    "lambda_c": 0.3,
+    "print_freq": 100,
+    "val_print_freq": 500,
+    "pck_thr": 0.5,
+    "pck_thresholds": [
+      0.5,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "eval_map": true,
+    "eval_split": "val",
+    "source_eval_split": "val",
+    "phase": "train",
+    "debug": false
+  }
+}
